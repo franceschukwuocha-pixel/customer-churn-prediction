@@ -1,2 +1,2 @@
 # customer-churn-prediction
-To predict customers that will stay and those that will leave
+To predict whether a customer is likely to churn or remain with the company.
